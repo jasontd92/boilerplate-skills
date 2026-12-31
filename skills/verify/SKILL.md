@@ -71,7 +71,7 @@ The implementer's brief, transcript, scratch notes or reasoning, or anyone's opi
 ### Walk the experience (anything a person uses)
 Taste is a judgment. Friction is not: it can be observed. Do this first, before the implementer's claims and the diff:
 
-1. **Do the job in the running app**, as the user would, with real data. Start one step before the change and end one step after it. Go through every repetition: a flow that is fine once can be tiresome between the first and second time.
+1. **Do the job in the running app**, as the user would, with real data. Play no sound on the user's machine: record which cues fire and when (Chromium: `--mute-audio`; WebKit has no such flag, so route the page's audio through a zero gain). Start one step before the change and end one step after it. Go through every repetition: a flow that is fine once can be tiresome between the first and second time.
 2. **Write down each tap, question, wait and sound**, with what the user knows and is doing at that moment.
 3. **Flag what the job does not need:** a tap or wait with no purpose, a question asked before it can be answered, the same thing done twice, a message or sound that is not true yet, or anything that made you stop to work out what it meant.
 
